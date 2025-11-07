@@ -1,0 +1,12 @@
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\bin\Debug\net9.0\ArtisanHub.Domain.deps.json
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\bin\Debug\net9.0\ArtisanHub.Domain.dll
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\bin\Debug\net9.0\ArtisanHub.Domain.pdb
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.AssemblyInfoInputs.cache
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.AssemblyInfo.cs
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.sourcelink.json
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.dll
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\refint\ArtisanHub.Domain.dll
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ArtisanHub.Domain.pdb
+C:\Users\Prince\Desktop\Work\ArtisanHub\ArtisanHub.Domain\obj\Debug\net9.0\ref\ArtisanHub.Domain.dll
